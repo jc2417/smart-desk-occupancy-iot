@@ -1,0 +1,13 @@
+# Local Arduino IoT Cloud configuration - keep device credentials private
+firmware/SmartDesk/thingProperties.h
+
+# Arduino build/editor outputs
+build/
+*.elf
+*.hex
+*.bin
+*.map
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
